@@ -1,7 +1,7 @@
 {
   "name": "@local/workspace-migration",
   "version": "0.1.0",
-  "private": true,
+  "private": false,
   "type": "module",
   "description": "Move a whole workspace to another directory, or move one session to another workspace, from the sidebar.",
   "keywords": [
