@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" aria-label="A workspace with three sessions moving to another folder">
+  <defs>
+    <linearGradient id="wmPane" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dbeafe"/>
+      <stop offset="1" stop-color="#eff6ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="40" y="70" width="230" height="160" rx="14" fill="url(#wmPane)" stroke="#93c5fd" stroke-width="2"/>
+  <rect x="40" y="70" width="230" height="42" rx="14" fill="#bfdbfe"/>
+  <rect x="40" y="98" width="230" height="14" fill="#bfdbfe"/>
+  <path d="M62 84h14l4 4h12v12H62Z" fill="#2563eb" opacity="0.85"/>
+  <rect x="64" y="130" width="150" height="10" rx="5" fill="#93c5fd"/>
+  <rect x="64" y="152" width="182" height="10" rx="5" fill="#bfdbfe"/>
+  <rect x="64" y="174" width="120" height="10" rx="5" fill="#bfdbfe"/>
+  <rect x="64" y="196" width="166" height="10" rx="5" fill="#dbeafe"/>
+
+  <rect x="370" y="70" width="230" height="160" rx="14" fill="url(#wmPane)" stroke="#93c5fd" stroke-width="2"/>
+  <rect x="370" y="70" width="230" height="42" rx="14" fill="#bfdbfe"/>
+  <rect x="370" y="98" width="230" height="14" fill="#bfdbfe"/>
+  <path d="M392 84h14l4 4h12v12h-30Z" fill="#2563eb" opacity="0.85"/>
+  <rect x="394" y="130" width="150" height="10" rx="5" fill="#93c5fd"/>
+  <rect x="394" y="152" width="182" height="10" rx="5" fill="#bfdbfe"/>
+  <rect x="394" y="174" width="120" height="10" rx="5" fill="#bfdbfe"/>
+  <rect x="394" y="196" width="166" height="10" rx="5" fill="#dbeafe"/>
+
+  <path d="M292 150h56" fill="none" stroke="#2563eb" stroke-width="6" stroke-linecap="round"/>
+  <path d="M334 136l18 14-18 14" fill="none" stroke="#2563eb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

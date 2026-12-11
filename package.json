@@ -1,0 +1,50 @@
+{
+  "name": "@local/workspace-migration",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Move a whole workspace to another directory, or move one session to another workspace, from the sidebar.",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "workspace",
+    "session-migration"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MagicInstall/dsh-workspace-migration.git"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-ui-context-menu"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node test/logfile.test.mjs && node test/engine.test.mjs && node test/client.test.mjs"
+  }
+}

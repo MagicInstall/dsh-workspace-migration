@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Workspace migration",
+    "description": "Move a whole workspace to another folder, or move one session to another workspace, from the sidebar. Session titles, history, and workspace registration are kept. Drag a session onto a workspace header, or use its context menu. Open or running sessions cannot be moved.",
+    "detail": "docs/DETAIL.md"
+  }
+}
