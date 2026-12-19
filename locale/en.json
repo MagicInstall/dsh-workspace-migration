@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Workspace migration",
-    "description": "Move a whole workspace to another folder, or move one session to another workspace, from the sidebar. Session titles, history, and workspace registration are kept. Drag a session onto a workspace header, or use its context menu. Open or running sessions cannot be moved.",
+    "description": "Move a whole workspace to another folder or move one session to another workspace from the sidebar. You can also permanently delete a workspace together with all its session records, projection cache, and the project directory. Session titles, history, and workspace registration are kept when moving. Drag a session onto a workspace header, or use its context menu. If a session was opened, restart Harness before moving or permanently deleting it.",
     "detail": "docs/DETAIL.md"
   }
 }
